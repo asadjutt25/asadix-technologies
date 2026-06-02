@@ -1,0 +1,62 @@
+{
+  "company": {
+    "name": "ASADIX Technologies",
+    "description": "We are a forward-thinking technology company dedicated to transforming businesses through innovative digital solutions, cutting-edge automation, and data-driven strategies.",
+    "mission": "To empower organizations with intelligent technology solutions that streamline operations, drive growth, and create lasting competitive advantages in the digital age.",
+    "vision": "To become the most trusted technology partner for businesses worldwide, pioneering innovations that shape the future of digital transformation."
+  },
+  "stats": [
+    { "value": "150+", "label": "Projects Delivered" },
+    { "value": "80+", "label": "Happy Clients" },
+    { "value": "99%", "label": "Satisfaction Rate" },
+    { "value": "24/7", "label": "Expert Support" }
+  ],
+  "values": [
+    {
+      "icon": "💡",
+      "title": "Innovation",
+      "description": "We constantly push boundaries and embrace new technologies to deliver groundbreaking solutions."
+    },
+    {
+      "icon": "🤝",
+      "title": "Integrity",
+      "description": "We build trust through transparency, honesty, and unwavering commitment to our clients."
+    },
+    {
+      "icon": "🏆",
+      "title": "Excellence",
+      "description": "We hold ourselves to the highest standards, delivering quality that exceeds expectations."
+    },
+    {
+      "icon": "🚀",
+      "title": "Growth",
+      "description": "We are dedicated to continuous improvement and helping our clients scale new heights."
+    }
+  ],
+  "team": [
+    {
+      "name": "Asad Shabbir",
+      "role": "CEO & Founder",
+      "bio": "Visionary leader with 10+ years in technology and business transformation.",
+      "image": "https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=400"
+    },
+    {
+      "name": "Sara Ahmed",
+      "role": "CTO",
+      "bio": "Expert architect driving our technical vision and engineering excellence.",
+      "image": "https://images.pexels.com/photos/3763188/pexels-photo-3763188.jpeg?auto=compress&cs=tinysrgb&w=400"
+    },
+    {
+      "name": "Ali Hassan",
+      "role": "Lead Developer",
+      "bio": "Full-stack wizard crafting elegant solutions to complex problems.",
+      "image": "https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=400"
+    },
+    {
+      "name": "Zara Khan",
+      "role": "UI/UX Designer",
+      "bio": "Creative designer passionate about beautiful and intuitive experiences.",
+      "image": "https://images.pexels.com/photos/3756679/pexels-photo-3756679.jpeg?auto=compress&cs=tinysrgb&w=400"
+    }
+  ]
+}
